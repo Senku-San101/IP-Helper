@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="IP Command Helper" width="100%" />
+<img src="./banner.png" alt="IP Command Helper" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Bash-Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
